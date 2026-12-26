@@ -1,0 +1,14 @@
+Python 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+====== RESTART: C:\Users\HP\OneDrive\Desktop\fasta project\fasta_stats.py ======
+Sequence: NC_012920.1 Homo sapiens mitochondrion, complete genome
+Length: 16569
+GC content: 44.36%
+Composition:
+  A: 5124 (30.93%)
+  C: 5181 (31.27%)
+  G: 2169 (13.09%)
+  N: 1 (0.01%)
+  T: 4094 (24.71%)
+
