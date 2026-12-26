@@ -9,6 +9,8 @@ Needs Python 3.6 or newer. No extra libraries.
 
 Replace `human_mito.fasta` with any DNA/RNA FASTA file.
 
+In IDLE: open fasta_stats.py, press Shift+F5 and type human_mito.fasta
+
 ## Dataset
 Human mitochondrial genome, NCBI accession NC_012920.1:
 https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1
